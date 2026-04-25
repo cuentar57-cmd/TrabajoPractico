@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEPAL | Respuestas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1730;--card:rgba(255,255,255,.08);--line:rgba(255,255,255,.15);--text:#eef6ff;--muted:#a7b6c8;--accent:#69e8ff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui;background:linear-gradient(135deg,#07111f,#0b1730);color:var(--text)}
+    header{position:sticky;top:0;backdrop-filter:blur(10px);background:rgba(7,17,31,.7);border-bottom:1px solid var(--line)}
+    .wrap{width:min(1100px,calc(100% - 24px));margin:0 auto}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+    .brand{font-weight:800;letter-spacing:-.02em}
+    .links a{color:var(--muted);text-decoration:none;margin-left:10px;padding:8px 10px;border-radius:999px}
+    .links a:hover{background:rgba(255,255,255,.08);color:var(--text)}
+    .hero{padding:56px 0 24px}
+    h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:0 0 12px;letter-spacing:-.04em}
+    .lead{color:var(--muted);max-width:720px;line-height:1.6}
+    section{padding:36px 0}
+    h2{margin:0 0 12px;font-size:clamp(1.6rem,3.6vw,2.4rem);letter-spacing:-.03em}
+    .grid{display:grid;gap:14px}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+    .card h3{margin:0 0 8px}
+    .card p,.card li{color:var(--muted);line-height:1.6}
+    .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);margin-bottom:10px}
+    .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 10px;margin:4px;color:var(--muted)}
+    .footer{border-top:1px solid var(--line);color:var(--muted);padding:24px 0 40px}
+    @media (max-width:900px){.grid-2,.grid-3{grid-template-columns:1fr}}
+  
+    /* ANIMACIONES */
+    .card, h1, h2, .lead {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.8s ease forwards;
+    }
+
+    .card:nth-child(1){animation-delay:0.2s}
+    .card:nth-child(2){animation-delay:0.4s}
+    .card:nth-child(3){animation-delay:0.6s}
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* HOVER EFECTO */
+    .card:hover{
+      transform: translateY(-6px) scale(1.02);
+      transition: 0.3s ease;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    /* SCROLL SUAVE */
+    html{
+      scroll-behavior: smooth;
+    }
+
+  
+    /* FONDO ANIMADO (SIN CAMBIAR ESTRUCTURA) */
+    body{
+      background: linear-gradient(270deg, #07111f, #0b1730, #101c40);
+      background-size: 600% 600%;
+      animation: gradientMove 12s ease infinite;
+    }
+
+    @keyframes gradientMove{
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+
+  
+    /* ANIMACIÓN EN TÍTULOS */
+    h1, h2 {
+      position: relative;
+      overflow: hidden;
+    }
+
+    h1::after, h2::after {
+      content: '';
+      position: absolute;
+      left: -100%;
+      bottom: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      animation: lineMove 3s infinite;
+    }
+
+    @keyframes lineMove {
+      0% { left: -100%; }
+      50% { left: 100%; }
+      100% { left: 100%; }
+    }
+
+    h1 {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: titleGlow 3s ease-in-out infinite;
+    }
+
+    h2 {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: titleGlow 3s ease-in-out infinite;
+    }
+
+    @keyframes titleGlow {
+      0%, 100% { text-shadow: 0 0 0 rgba(105,232,255,0); }
+      50% { text-shadow: 0 0 18px rgba(105,232,255,0.55); }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">CEPAL · Enfoque estructural</div>
+      <div class="links">
+        <a href="#a">A</a>
+        <a href="#b">B</a>
+        <a href="#c">C</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">Trabajo práctico</span>
+      <h1>Respuestas sobre desarrollo (CEPAL)</h1>
+      <p class="lead">Comparación entre crecimiento y desarrollo estructural, concepto de centro–periferia y aplicación al caso argentino.</p>
+    </section>
+
+    <!-- A -->
+    <section id="a">
+      <h2>A) Desarrollo como crecimiento vs. desarrollo estructural</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Desarrollo como crecimiento</h3>
+          <ul>
+            <li>Mide el aumento del PBI o ingreso per cápita.</li>
+            <li>Se enfoca en resultados agregados (cuánto crece).</li>
+            <li>Puede coexistir con desigualdad, desempleo o baja diversificación.</li>
+            <li>No explica por sí solo cambios en la estructura productiva.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Desarrollo estructural (CEPAL)</h3>
+          <ul>
+            <li>Implica <strong>cambio en la estructura económica y social</strong>.</li>
+            <li>Busca <strong>diversificación productiva</strong> y mayor contenido tecnológico.</li>
+            <li>Reduce la <strong>heterogeneidad estructural</strong> (brechas de productividad).</li>
+            <li>Integra crecimiento con <strong>equidad</strong>, empleo y mejor distribución del ingreso.</li>
+            <li>Requiere <strong>políticas públicas</strong>, instituciones y aprendizaje tecnológico.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <p><strong>Idea clave:</strong> crecer es necesario pero no suficiente; el desarrollo exige transformar <em>qué</em> y <em>cómo</em> se produce, y <em>cómo</em> se distribuyen los resultados.</p>
+      </div>
+    </section>
+
+    <!-- B -->
+    <section id="b">
+      <h2>B) ¿Qué se entiende por centro y periferia?</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Centro</h3>
+          <p>Economías industrializadas, con alta productividad, innovación y sectores de alto valor agregado. Exportan manufacturas y tecnología.</p>
+        </article>
+        <article class="card">
+          <h3>Periferia</h3>
+          <p>Economías con especialización en bienes primarios o de menor contenido tecnológico, baja diversificación y mayores brechas internas.</p>
+        </article>
+        <article class="card">
+          <h3>Relación centro–periferia</h3>
+          <ul>
+            <li>Intercambio asimétrico: la periferia compra bienes industriales y vende primarios.</li>
+            <li><strong>Restricción externa</strong>: falta de divisas para sostener el crecimiento.</li>
+            <li><strong>Dependencia</strong> tecnológica y financiera.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <p><strong>Idea clave:</strong> no es solo un nivel de ingreso, sino una <em>estructura</em> y una <em>relación histórica</em> que condiciona el desarrollo.</p>
+      </div>
+    </section>
+
+    <!-- C -->
+    <section id="c">
+      <h2>C) Aplicación del enfoque estructural al caso argentino</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Rasgos estructurales</h3>
+          <ul>
+            <li><strong>Especialización</strong> en agro y recursos naturales.</li>
+            <li><strong>Industria incompleta</strong> y dependencia de insumos/tecnología importada.</li>
+            <li><strong>Heterogeneidad</strong>: sectores muy productivos conviven con otros rezagados e informales.</li>
+            <li><strong>Vulnerabilidad externa</strong>: ciclos de escasez de divisas.</li>
+          </ul>
+          <div>
+            <span class="pill">agroexportación</span>
+            <span class="pill">restricción externa</span>
+            <span class="pill">informalidad</span>
+            <span class="pill">brechas regionales</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Desafíos y lineamientos</h3>
+          <ul>
+            <li><strong>Diversificar</strong> la matriz productiva (más sectores de alto valor).</li>
+            <li><strong>Política industrial y tecnológica</strong> para aprendizaje e innovación.</li>
+            <li><strong>Encadenamientos</strong> (agregar valor a recursos naturales).</li>
+            <li><strong>Estabilidad macro</strong> con manejo de la restricción externa.</li>
+            <li><strong>Equidad</strong>: empleo formal, salarios y protección social.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <p><strong>Síntesis:</strong> el enfoque estructural sugiere que Argentina debe pasar de un patrón primario–dependiente a uno <em>diversificado, innovador y con equidad</em>, para sostener el crecimiento en el tiempo.</p>
+      </div>
+    </section>
+
+    <section class="footer">
+      <p>Conclusión general: la CEPAL propone integrar crecimiento con cambio estructural y equidad, entendiendo las restricciones externas y la relación centro–periferia como claves del desarrollo latinoamericano.</p>
+    </section>
+  </main>
+</body>
+</html>
